@@ -778,9 +778,72 @@
                 justify-content: center;
             }
         }
+        /* America Strip */
+        .america-strip {
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+            color: white;
+            padding: 8px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .america-strip .flag-icon { font-size: 1.1rem; }
+
+        /* Infographic Section */
+        .infographic-section {
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #EFF6FF 0%, #FEF2F2 100%);
+        }
+        .infographic-container {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .infographic-text h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+        }
+        .infographic-text ul { list-style: none; }
+        .infographic-text li {
+            padding: 12px 0;
+            padding-left: 35px;
+            position: relative;
+            font-size: 1.05rem;
+            color: var(--gray);
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .infographic-text li:before { content: "💼"; position: absolute; left: 0; }
+        .infographic-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(30, 64, 175, 0.15);
+        }
+        @media (max-width: 768px) {
+            .infographic-container { grid-template-columns: 1fr; }
+            .infographic-text { order: 1; }
+        }
     </style>
 </head>
 <body>
+    <!-- America Strip -->
+    <div class="america-strip">
+        <span class="flag-icon">🇺🇸</span>
+        <span>Built for American Entrepreneurs</span>
+        <span>|</span>
+        <span>🔒 SOC 2 Compliant</span>
+        <span>|</span>
+        <span>📋 IRS-Ready Reports</span>
+        <span class="flag-icon">🇺🇸</span>
+    </div>
+
     <header>
         <nav class="container">
             <div class="logo">
@@ -923,6 +986,26 @@
                     <h3>Save Time & Money</h3>
                     <p>Automate repetitive tasks and focus on growing your business</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infographic Section -->
+    <section class="infographic-section">
+        <div class="infographic-container">
+            <div class="infographic-text">
+                <h2>Complete Business Management for America</h2>
+                <ul>
+                    <li>Professional invoices with automatic sales tax for all 50 states</li>
+                    <li>AI-powered receipt scanning with IRS tax code categorization</li>
+                    <li>Real-time dashboards with P&L and cash flow analytics</li>
+                    <li>Automatic 1099 form generation and quarterly estimates</li>
+                    <li>Payment reminders that get you paid 2x faster</li>
+                    <li>Schedule C ready reports for tax season</li>
+                </ul>
+            </div>
+            <div class="infographic-image">
+                <img src="infographic-business-usa.png" alt="American Business Management - Invoicing, Expenses, and Tax Compliance">
             </div>
         </div>
     </section>
